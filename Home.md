@@ -31,11 +31,17 @@ Buenas Prácticas
 Existe varias prácticas que debemos tener presentes cuando utilizamos o generamos excepciones con el fin de escribir un código simple, fácil y entendible.
 
 [No a los código de retorno. Si a las excepciones](https://github.com/matiaspw/exceptions/wiki/No-a-los-c%C3%B3digo-de-retorno.-Si-a-las-excepciones)
+
 [Contexto de Ejecución](https://github.com/matiaspw/exceptions/wiki/Contexto-de-ejecuci%C3%B3n)
+
 [Excepciones en términos de ejecutor](https://github.com/matiaspw/exceptions/wiki/Excepciones-en-t%C3%A9rminos-del-ejecutor)
+
 [No retornar null](https://github.com/matiaspw/exceptions/wiki/No-retornar-null)
+
 [Las excepciones se diseñan](https://github.com/matiaspw/exceptions/wiki/Las-excepciones-se-dise%C3%B1an)
+
 [Atrapalas sólo si es necesario](https://github.com/matiaspw/exceptions/wiki/Atrapalas-s%C3%B3lo-si-es-necesario)
+
 
 
 
