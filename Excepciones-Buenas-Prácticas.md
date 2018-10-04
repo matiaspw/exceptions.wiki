@@ -2,7 +2,9 @@
 
 Googleando un poco y leyendo bibliografía vinculada a la programación orientada a objetos, podemos encontrar múltiples definiciones de lo que es una excepción. Desde mi opinión, podemos definir una excepción a través de la siguiente frase:
 
+
 _“Evento que ocurre durante la ejecución de un programa y que interrumpe el flujo normal de ejecución.”_
+
 
 De esta definición rescatamos algunos conceptos importantes:
 
@@ -18,6 +20,8 @@ Las excepciones se generar en tiempo de ejecución. Por ende, manejarlas es impo
 ** flujo normal **
 Las excepciones interrumpen el flujo normal. No son parte de la funcionalidad principal.
 
+
+
 # Manejo de Excepciones (Exception Handling)
 Ahora bien, que hacemos con la excepciones? Aquí es donde empezamos a escuchar el término "manejo de excepciones".
 
@@ -25,4 +29,4 @@ El manejo de excepciones es una técnica para controlar los errores ocasionados 
 
 Buenas Prácticas
 Existe varias prácticas que debemos tener presentes cuando utilizamos o generamos excepciones con el fin de escribir un código simple, fácil y entendible.
-***
+
