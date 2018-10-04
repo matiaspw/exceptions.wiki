@@ -10,17 +10,22 @@ De esta definición rescatamos algunos conceptos importantes:
 Son un suceso imprevisto por fuera de lo que pensamos que debía suceder.
 
 **ejecución**
-Las excepciones se generar el tiempo de ejecución. Por ende, manejarlas es importante para brindar una experiencia de usuario adecuada.
+Las excepciones se generar en tiempo de ejecución. Por ende, manejarlas es importante para brindar una experiencia de usuario adecuada.
 
 **interrupción**
-"Impedir que continúe lo que estaba sucediendo". O sea, el código en ejecución no continua ejecutándose como esperamos.
+"Impedir que continúe lo que estaba sucediendo". O sea, el código en ejecución no continua como nuestro algoritmo lo define.
 
 **flujo normal**
-Las excepciones interrumpen el flujo normal. Por ende, no son parte central o principal de la funcionalidad en donde se generan.
+Las excepciones interrumpen el flujo normal. No son parte de la funcionalidad principal.
+
 
 # Manejo de Excepciones (Exception Handling)
 
-Ahora bien, que hacemos con la excepciones? Aquí es donde empezamos a escuchar del término "manejo de excepciones". 
+Ahora bien, que hacemos con la excepciones? Aquí es donde empezamos a escuchar el término "manejo de excepciones". 
 
-El manejo de excepciones es una técnica para controlar los errores ocasionados durante la ejecución. Esta capacidad de control, nos permite tomar decisiones. Y cuando hablamos de "tomar decisiones", nos referimos a ejecutar código ante la aparición de una excepción.
+El manejo de excepciones es una técnica para controlar los errores ocasionados durante la ejecución. Esta capacidad de control, nos permite tomar decisiones. Y cuando hablamos de "tomar decisiones", nos referimos a ejecutar código particular ante la aparición de una excepción.
+
+# Buenas Prácticas
+
+Existe varias prácticas que debemos tener presentes cuando utilizamos o generamos excepciones con el fin de escribir un código simple, fácil y entendible.
 
