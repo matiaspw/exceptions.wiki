@@ -1,3 +1,3 @@
-#¿Qué es una excepción?
+# ¿Qué es una excepción?
 
-#Manejo de Excepciones (Exception Handling)
+# Manejo de Excepciones (Exception Handling)
