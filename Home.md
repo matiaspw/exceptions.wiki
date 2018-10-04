@@ -1,4 +1,4 @@
-# ¿Qué es una excepción?
+## ¿Qué es una excepción?
 
 Googleando un poco y leyendo bibliografía vinculada a la programación orientada a objetos, podemos encontrar múltiples definiciones de lo que es una excepción. Desde mi opinión, podemos definir una excepción a través de la siguiente frase:
 
@@ -22,12 +22,12 @@ Las excepciones interrumpen el flujo normal. No son parte de la funcionalidad pr
 
 
 
-# Manejo de Excepciones (Exception Handling)
+## Manejo de Excepciones (Exception Handling)
 Ahora bien, que hacemos con la excepciones? Aquí es donde empezamos a escuchar el término "manejo de excepciones".
 
 El manejo de excepciones es una técnica para controlar los errores ocasionados durante la ejecución. Esta capacidad de control, nos permite tomar decisiones. Y cuando hablamos de "tomar decisiones", nos referimos a ejecutar código particular ante la aparición de una excepción.
 
-# Buenas Prácticas
+## Buenas Prácticas
 Existe varias prácticas que debemos tener presentes cuando utilizamos o generamos excepciones con el fin de escribir un código simple, fácil y entendible. 
 
 A continuación les comparto algunas que considero las más importantes. Junto a cada una de ellas, en el repositorio, tienen un ejemplo para comprender el concepto con un poco de código.
