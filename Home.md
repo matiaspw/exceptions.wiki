@@ -27,7 +27,7 @@ Ahora bien, que hacemos con la excepciones? Aquí es donde empezamos a escuchar 
 
 El manejo de excepciones es una técnica para controlar los errores ocasionados durante la ejecución. Esta capacidad de control, nos permite tomar decisiones. Y cuando hablamos de "tomar decisiones", nos referimos a ejecutar código particular ante la aparición de una excepción.
 
-Buenas Prácticas
+# Buenas Prácticas
 Existe varias prácticas que debemos tener presentes cuando utilizamos o generamos excepciones con el fin de escribir un código simple, fácil y entendible.
 
 [No a los código de retorno. Si a las excepciones](https://github.com/matiaspw/exceptions/wiki/No-a-los-c%C3%B3digo-de-retorno.-Si-a-las-excepciones)
