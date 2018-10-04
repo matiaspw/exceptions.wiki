@@ -6,12 +6,12 @@ Googleando un poco y leyendo bibliografía vinculado a la programación orientad
 
 De esta definición podemos destacar algunos conceptos importantes:
 
-** evento **
+**evento**
 
-** ejecución **
+**ejecución**
 
-** interrupción **
+**interrupción**
 
-** flujo normal **
+**flujo normal**
 
 # Manejo de Excepciones (Exception Handling)
