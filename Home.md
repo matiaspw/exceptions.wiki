@@ -1,6 +1,6 @@
 ## ¿Qué es una excepción?
 
-Googleando un poco y leyendo bibliografía vinculada a la programación orientada a objetos, podemos encontrar múltiples definiciones de lo que es una excepción. Desde mi opinión, podemos definir una excepción a través de la siguiente frase:
+Googleando un poco y leyendo bibliografía sobre programación orientada a objetos, podemos encontrar múltiples definiciones de lo que es una excepción. Desde mi opinión, la podemos definición como: 
 
 
 _“Evento que ocurre durante la ejecución de un programa y que interrumpe el flujo normal de ejecución.”_
