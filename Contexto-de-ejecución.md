@@ -5,5 +5,5 @@ Un enfoque es sumar información de contexto que nos permita entender bajo que c
 En en ejemplo, se crea una clase de excepción personalizada donde se agregar la información de contexto de una forma simple. De esta forma, al almacenar la excepción generada, existirá información adicional que nos permita entender que sucedió y solucionar el problema de raíz.
 
 
-Pueden encontrar el ejemplo en el siguiente[link](https://github.com/matiaspw/exceptions/blob/master/exception-context/ExceptionContextExample.cs)
+Pueden encontrar el ejemplo en el siguiente [link](https://github.com/matiaspw/exceptions/blob/master/exception-context/ExceptionContextExample.cs).
 
