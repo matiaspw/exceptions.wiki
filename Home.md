@@ -30,7 +30,7 @@ El manejo de excepciones es una técnica para controlar los errores ocasionados 
 ## Buenas Prácticas
 Existe varias prácticas que debemos tener presentes cuando utilizamos o generamos excepciones con el fin de escribir un código simple, fácil y entendible. 
 
-A continuación les comparto algunas que considero las más importantes. Junto a cada una de ellas, en el repositorio, tienen un ejemplo para comprender el concepto con un poco de código.
+A continuación les comparto algunas que considero las más importantes. Junto a cada una de ellas, en el repositorio, tienen un ejemplo de código para comprender el concepto.
 
 [No a los código de retorno. Si a las excepciones](https://github.com/matiaspw/exceptions/wiki/No-a-los-c%C3%B3digo-de-retorno.-Si-a-las-excepciones)
 
