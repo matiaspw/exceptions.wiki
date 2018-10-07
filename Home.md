@@ -9,16 +9,16 @@ _“Evento que ocurre durante la ejecución de un programa y que interrumpe el f
 De esta definición rescatamos algunos conceptos importantes:
 
 **evento**. 
-Son un suceso imprevisto por fuera de lo que pensamos que debía suceder
+Son un suceso imprevisto por fuera de lo que debía suceder.
 
 **ejecución**.
-Las excepciones se generar en tiempo de ejecución. Por ende, manejarlas es importante para brindar una experiencia de usuario adecuada.
+Las excepciones se generar en tiempo de ejecución. Por ende, manejarlas es importante para evitar la caída del software.
 
 **interrupción**.
 "Impedir que continúe lo que estaba sucediendo". O sea, el código en ejecución no continua como nuestro algoritmo lo define.
 
 **flujo normal**.
-Las excepciones interrumpen el flujo normal. No son parte de la funcionalidad principal.
+Las excepciones interrumpen el flujo normal. No son parte de la funcionalidad normal.
 
 
 
