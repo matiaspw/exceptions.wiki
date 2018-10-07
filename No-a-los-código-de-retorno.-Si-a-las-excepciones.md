@@ -1,4 +1,4 @@
-Muchas veces cuando desarrollamos un método de una clase, tomamos la decisión de retornar un estado dentro del resultado. Este resultado debe ser evaluado por la clase que invoca tomando la decisión de un comportamiento alternativo al flujo principal de ejecución.
+Muchas veces cuando desarrollamos un método de una clase, tomamos la decisión de retornar un estado como resultado. Este resultado debe ser evaluado por la clase que invoca tomando la decisión de un comportamiento alternativo al flujo principal de ejecución.
 
 Una práctica, es manejar estos estados como excepciones generadas a partir de una condición que, luego, deberá ser atrapada por la clase ejecutora para tomar la decisión de como continuar.
 
