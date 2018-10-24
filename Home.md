@@ -82,7 +82,7 @@ Cuando vamos escribiendo código y lo debugueamos, suelen aparecer excepciones. 
 
 Debemos capturar excepciones si vamos a realizar la ejecución de un algoritmo particular ante su aparición. Caso contrario, debemos dejar que la excepción "suba" hasta que sea manejada por un objeto determinado que vaya a procesar la excepción. 
 
-Si tienes dudas en que hacer con la excepción, lo mejor que podes hacer es dejar que “suba”. Alguien, realmente, sabré qué hacer con ella.
+Si tienes dudas en que hacer con la excepción, lo mejor que podes hacer es dejar que siga su camino en el código. Alguien, realmente, sabré qué hacer con ella.
 
 
 
