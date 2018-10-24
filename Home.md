@@ -1,6 +1,6 @@
 ## ¿Qué es una excepción?
 
-Googleando un poco y leyendo bibliografía sobre programación orientada a objetos, podemos encontrar múltiples definiciones de lo que es una excepción. Desde mi opinión, la podemos definición como: 
+Googleando un poco y leyendo bibliografía sobre programación orientada a objetos, podemos encontrar múltiples definiciones de lo que es una excepción. Desde mi opinión, la podemos definir como: 
 
 
 _“Evento que ocurre durante la ejecución de un programa y que interrumpe el flujo normal de ejecución.”_
@@ -12,7 +12,7 @@ De esta definición rescatamos algunos conceptos importantes:
 Son un suceso imprevisto por fuera de lo que debía suceder.
 
 **ejecución**.
-Las excepciones se generar en tiempo de ejecución. Por ende, manejarlas es importante para evitar la caída del software.
+Las excepciones se generan en tiempo de ejecución. Por ende, manejarlas es importante para evitar la caída del software.
 
 **interrupción**.
 "Impedir que continúe lo que estaba sucediendo". O sea, el código en ejecución no continua como nuestro algoritmo lo define.
