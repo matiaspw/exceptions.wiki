@@ -32,7 +32,7 @@ Existe varias prácticas que debemos tener presentes cuando utilizamos o generam
 
 A continuación les comparto algunas que considero las más importantes. Junto a cada una de ellas, en el repositorio, tienen un ejemplo de código para comprender el concepto.
 
-[No a los código de retorno. Si a las excepciones]
+### No a los código de retorno. Si a las excepciones
 Muchas veces cuando desarrollamos un método de una clase, tomamos la decisión de retornar un estado como resultado. Este resultado debe ser evaluado por la clase que invoca teniendo que tomar la decisión de un comportamiento alternativo al flujo principal de ejecución.
 
 Una práctica, es manejar estos estados como excepciones generadas a partir de una condición que, luego, deberá ser atrapada por la clase ejecutora para tomar la decisión de como continuar.
@@ -41,7 +41,7 @@ La ventaja de esta práctica es que la excepción genera un cambio en el flujo d
 
 El ejemplo de esta práctica pueden encontrarlo [aquí](https://github.com/matiaspw/exceptions/tree/master/no-return-codes).
 
-[Contexto de Ejecución]
+### Contexto de Ejecución
 Una aplicación puede generar múltiples excepciones pero, muchas veces, no tienen la información suficiente para comprender por qué sucedieron. 
 
 Un enfoque es sumar información de contexto que nos permita entender bajo que circunstancias sucedió dicha excepción como puede ser, por ejemplo, los parámetros que fueron recibidos en el método al momento de ejecutarse su algoritmo.
@@ -50,7 +50,7 @@ En en ejemplo, se crea una clase de excepción personalizada donde se agregar la
 
 Pueden encontrar el ejemplo en el siguiente [link](https://github.com/matiaspw/exceptions/blob/master/exception-context/ExceptionContextExample.cs).
 
-[Excepciones en términos de ejecutor]
+### Excepciones en términos de ejecutor
 Existen muchas formas de clasificar los errores. Sea por tipo, componente, origen, etc. Pelo lo importante no es la clasificación sino en como ellas deberían ser manejadas dentro del código.
 
 Podemos detectar que muchas veces, atrapamos excepciones para, luego, terminar realizando el mismo manejo. Aquí es donde podemos aplicar técnicas como wrappers para simplificar como debemos manejar esta excepciones generando un tipo común de excepción.
@@ -59,7 +59,7 @@ Una de las ventajas de este enfoque es simplificar tu código y bajar el acoplam
 
 En el siguiente link podrán encontrar un ejemplo [link](https://github.com/matiaspw/exceptions/tree/master/exception-wrapper).
 
-[No retornar null]
+### No retornar null
 Muchas veces somos generadores de excepciones por el código que realizamos. Retornar null como respuesta es uno de estos casos. 
 
 Cuando retornamos null como respuesta de un método, estamos viéndonos obligados a manejar la situación ya que nuestro código es propenso a una referencia nula. En consecuencia, nuestro código empieza a verse con líneas que validan si el objeto es nulo o no. Algo como, if(objeto != null). 
@@ -69,7 +69,7 @@ Una opción es modelar el resultado vacío (conocido como el patrón null object
 Les dejo el ejemplo en el repositorio. [link](https://github.com/matiaspw/exceptions/tree/master/null-return)
 
 
-[Las excepciones se diseñan]
+### Las excepciones se diseñan
 Cuando hablamos de programación orientada a objetos, también, hablamos del diseño de los objetos que componente nuestro problema de dominio. Pensamos en las clases que representan una venta en un sistema de ventas o un producto en un sistema de stock. Pero, olvidamos pensar y diseñar las excepciones que son parte de este dominio.
 
 Cuando diseñamos excepciones, deben ser pensadas desde el enfoque del domino del cual son parte y así como las clases, ellas también son objetos sobre los cuales pueden aplicarse principios de POO y SOLID.
@@ -77,8 +77,8 @@ Cuando diseñamos excepciones, deben ser pensadas desde el enfoque del domino de
 Les dejo el [link](https://github.com/matiaspw/exceptions/tree/master/custom-exceptions) del repositorio con un ejemplo de diseño de excepciones. 
 
 
-[Atrapalas sólo si es necesario]
-Cuando vamos escribiendo código y lo debugeamos, suelen aparecer excepciones. Entonces, decimos agreguemos un try catch y manejemos el error. Caemos en esta situación en reiteradas ocasiones y, rara vez, nos detenemos a pensar si realmente debemos agregar ese try catch.
+### Atrapalas sólo si es necesario
+Cuando vamos escribiendo código y lo debugueamos, suelen aparecer excepciones. Entonces, decimos agreguemos un try catch y manejemos el error. Caemos en esta situación en reiteradas ocasiones y, rara vez, nos detenemos a pensar si realmente debemos agregar ese try catch.
 
 Debemos capturar excepciones si vamos a realizar la ejecución de un algoritmo particular ante su aparición. Caso contrario, debemos dejar que la excepción "suba" hasta que sea manejada por un objeto determinado que vaya a procesar la excepción. Como por ejemplo, loguearla.
 
